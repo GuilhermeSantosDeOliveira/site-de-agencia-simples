@@ -1,0 +1,176 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+}
+
+.navbar{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    height: 100px;
+    background-color: aquamarine;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+}
+
+.logo{
+    flex: 20%;
+    /* border: 1px solid red; */
+    text-align: center;
+    margin-left: 10%;
+}
+
+.menu{
+    flex: 70%;
+    /* border: 1px solid green; */
+    text-align: right;
+    padding: 20px;
+}
+
+.menu a{
+    color: #000;
+    font-size: 20px;
+    text-decoration: none;
+    padding: 20px 16px;
+}
+
+.menu a:hover{
+    border-top: 4px solid rgb(52, 28, 127);
+    color: palevioletred;
+
+}
+
+#botao{
+    background-color: rgb(29, 64, 204);
+    padding: 10px 20px;
+    color: aliceblue;
+    border-radius: 20px;
+    margin-right: 10%;
+    margin-left: 5%;
+}
+
+#botao:hover{
+    border: none;
+    background-color: #000;
+}
+.header{
+    height: 600px;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding-top: 100px;
+}
+
+.headline{
+    flex: 40%;
+    margin-left: 10%;
+}
+
+.headline h2{
+    font-weight: 900;
+    font-size: 20px;
+    color: rgb(16, 16, 107);
+    margin: 0%;
+    padding: 0%;
+}
+.img{
+    margin-right: 10%;
+    flex: 40%;
+    
+
+}
+.headline p{
+    text-align: left;
+
+}
+.contact-btn{
+    display: inline-block;
+    background-color: rgb(63, 63, 255);
+    color: aliceblue;
+    padding: 10px 5px;
+    border-radius: 10px;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.contact-btn:hover{
+    background-color: blueviolet;
+}
+
+.section{
+    display: inline-block;
+    
+    margin-top: 80px;
+    margin-left: 5%;
+    margin-right: 5%;
+    text-align: center;
+    padding: 5%;
+    width: 90%;
+}
+
+.section h2{
+    font-size: 50px;
+    margin: 0;
+    width: 100%;
+    font-weight: bold;
+    
+}
+
+.serviços{
+    display: inline-block;
+    margin-top: 5%;
+}
+.card{
+    display: inline-block;
+    width: 30%;
+    padding: 20px;
+    margin: 1%;
+    border: 1px solid rgb(101, 24, 174);
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.card:hover{
+    background-color: rgb(101, 24, 174);
+    color: white;
+    padding: 40px;
+}
+
+.card:hover img{
+    display: none;
+}
+
+.card:hover .card-text{
+    display: none;
+}
+
+.ocult{
+    display: none;
+}
+
+.card:hover .ocult{
+    display: block;
+}
+
+footer{
+    margin-top: 100px;
+    height: 400px;
+    background-image: linear-gradient(180deg , rgb(84, 28, 137) , rgb(18, 18, 200) , black);
+    text-align: center;
+    border-top: 5px solid rgb(9, 87, 155);
+}
+
+.rodape{
+    padding: 100px;
+}
+.rodape h1{
+    color: #ffffff;
+}
